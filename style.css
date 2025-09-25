@@ -1,0 +1,20 @@
+
+/* style.css - basic reset and styles to approximate the reference screenshots */
+:root{
+  --main-font: 'Times New Roman', Times, serif;
+  --accent: #222;
+  --muted:#555;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:20px;font-family:var(--main-font);color:var(--accent);background:#fff}
+a{color:#1a0dab}
+h1{font-size:48px;margin:0 0 10px}
+h2{font-size:28px;margin:10px 0 20px}
+h3{font-size:20px;margin:18px 0 8px}
+img.responsive{max-width:560px;width:100%;height:auto;display:block;margin:12px 0}
+.container{max-width:900px}
+ul,ol{line-height:1.6}
+hr{border:none;border-top:2px solid #ddd;margin:18px 0}
+.attribution{font-size:11px;text-align:center;color:var(--muted);margin-top:30px}
+.list-double{margin-top:10px}
+.list-double ol{margin-left:22px}
